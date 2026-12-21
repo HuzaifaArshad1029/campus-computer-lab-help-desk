@@ -1,7 +1,7 @@
 # CS-117 Open-Ended Lab Report: Campus Computer Lab Help Desk
 
-**Student:** [Your name]  
-**Class:** 2K26-CS16  
+**Student:** Muhammad Huzaifa Arshad 591814 
+**Class:** BSCS-16-C 
 **Project:** Campus Computer Lab Help Desk
 
 ## 1. Design and reason for the choices
@@ -12,7 +12,7 @@ I kept the solution small and split it into parts that are easy to test. The web
 
 The page is served locally with `python -m http.server 8000`. The browser successfully loads `index.html` and its stylesheet. I then used the **Run 404 demo** button to request `missing-resource-demo.txt`, which is intentionally not included in the folder.
 
-- **HTTP 200:** the successful `index.html` or `style.css` request is shown below.
+- **HTTP 200:** the successful request is shown below.
 
   ![Network panel showing a successful HTTP 200 request](screenshots/network-200.png)
 
@@ -50,7 +50,7 @@ The terminal evidence is saved as `screenshots/backup-normal-test.png`, `screens
 
 The working CSV files and SQLite database stay on the computer while they are being edited. A backup copy of the fictional cleaned CSV and database can be stored in the university-approved OneDrive account. OneDrive is **SaaS**. The source code can be kept in the GitHub repository, which is also a **SaaS** platform. I would use Oracle VirtualBox on the local computer to run an Ubuntu virtual machine for Linux practice. VirtualBox is local virtualisation software, not a hosted cloud service, so it is not classified as IaaS, PaaS or SaaS in this setup. A hosted virtual machine would normally be IaaS, but it is not required for this small lab.
 
-For the view-only sharing task, I will share the fictional `devices_clean.csv` file through the approved cloud account, set the permission to **Can view**, and then remove the recipient's access. I will capture evidence before and after removing access.
+For the view-only sharing task, I will share the fictional `devices_clean.csv` file through the approved cloud account, set the permission to **Can view**, and then remove the recipient's access. I will capture evidence before and after removing access in screenshots folder.
 
 | Risk | How to reduce it |
 |---|---|
@@ -68,11 +68,3 @@ The main data issue was the repeated `D203` ID. Keeping both rows would have cou
 
 I would check the connection first and make sure both computers are on a network that allows them to communicate. Next, I would find the host computer's local IP address using `ipconfig`. I would confirm that the Python server is still running on port 8000, then ask the classmate to open `http://HOST-IP:8000` rather than `localhost`. Finally, I would check the firewall and the HTTP status in the browser. `localhost` points back to the computer currently being used, so on the classmate's computer it would not point to my computer.
 
-## Evidence still to add before submission
-
-- [ ] Actual browser screenshots showing HTTP 200 and 404.
-- [ ] DB Browser and SQL query result screenshots.
-- [ ] Terminal screenshots of the normal, invalid-input and low-space-warning tests.
-- [ ] GitHub commit history (`screenshots/github-commits.png`), the pull request with a classmate's comment (`screenshots/github-pull-request-comment.png`) and the merged status (`screenshots/github-pull-request-merged.png`).
-- [ ] Cloud view-only sharing (`screenshots/cloud-view-only.png`) and access-revoked (`screenshots/cloud-access-revoked.png`) screenshots.
-- [ ] Replace the student name and submit the actual GitHub repository URL.
