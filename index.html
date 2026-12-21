@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus Computer Lab Help Desk</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <nav class="top-nav" aria-label="Main navigation">
+            <a class="brand" href="#home">Campus IT Help Desk</a>
+            <a href="#reporting">Report a problem</a>
+        </nav>
+        <section class="hero" id="home">
+            <p class="eyebrow">COMPUTER LAB SUPPORT</p>
+            <h1>Something not working in the lab?</h1>
+            <p class="hero-text">Use this page to find out what information to give the lab support team and how to report a problem clearly.</p>
+            <a class="primary-link" href="#reporting">How to get help</a>
+        </section>
+    </header>
+
+    <main class="content">
+        <section class="intro-card">
+            <div>
+                <p class="eyebrow">CAMPUS SUPPORT</p>
+                <h2>Let's get your lab issue sorted.</h2>
+                <p>Report computer, printer, network or account-access problems to the lab engineer. Giving the correct device ID and a clear description helps the team investigate the issue.</p>
+            </div>
+            <div class="status-note">
+                <span class="status-dot" aria-hidden="true"></span>
+                <div>
+                    <strong>Before you report</strong>
+                    <p>Save your work and note the device ID shown on the computer or equipment label.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section-block" id="reporting">
+            <p class="eyebrow">REPORTING GUIDE</p>
+            <h2>What to include in your report</h2>
+            <div class="steps-grid">
+                <article class="step-card">
+                    <span class="step-number">01</span>
+                    <h3>Identify the device</h3>
+                    <p>Write down its asset ID, device type and the lab or room where you are using it.</p>
+                </article>
+                <article class="step-card">
+                    <span class="step-number">02</span>
+                    <h3>Describe the problem</h3>
+                    <p>Explain what you were trying to do, what happened and any error message shown.</p>
+                </article>
+                <article class="step-card">
+                    <span class="step-number">03</span>
+                    <h3>Contact the lab team</h3>
+                    <p>Tell the lab engineer in person or use the university's approved support channel. Do not include passwords.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="two-column section-block">
+            <div class="plain-panel">
+                <p class="eyebrow">QUICK CHECKLIST</p>
+                <h2>Have these details ready</h2>
+                <ul class="check-list">
+                    <li>Device ID (for example, D201)</li>
+                    <li>Lab room or location</li>
+                    <li>Approximate time the issue started</li>
+                    <li>A short description of the issue</li>
+                    <li>Any error message, if one appeared</li>
+                </ul>
+            </div>
+            <div class="demo-panel">
+                <p class="eyebrow">NETWORK TEST</p>
+                <h2>Check the missing-page example</h2>
+                <p>This button requests a file that is intentionally not part of the project. The browser should receive an HTTP 404 response for that one file.</p>
+                <button type="button" id="test-404">Run 404 demo</button>
+                <p class="demo-result" id="request-result" aria-live="polite">The test has not been run yet.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>Campus Computer Lab Help Desk · Student demonstration project</p>
+        <p class="footer-note">Use fictional examples only. Never share your password.</p>
+    </footer>
+</body>
+</html>
