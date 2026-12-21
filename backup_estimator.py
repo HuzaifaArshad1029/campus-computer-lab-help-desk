@@ -45,6 +45,10 @@ if total_size_mb <= available_storage_mb:
     print("Result: The backup fits in the available storage.")
     print("Remaining storage:", format(remaining_storage, ".2f"), "MB")
 
+    if remaining_storage <= available_storage_mb * 0.20:
+        print("Warning: Less than or equal to 20% of the storage will remain.")
+    else:
+        print("Storage level: There is a reasonable amount of space left.")
 else:
     print("Result: The backup does not fit in the available storage.")
     print("Please use a larger storage space or reduce the backup size.")
